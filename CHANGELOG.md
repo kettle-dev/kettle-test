@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [2.0.32] - 2026-12-04
+
+- TAG: [v2.0.32][2.0.32t]
+- COVERAGE: 97.46% -- 115/118 lines in 19 files
+- BRANCH COVERAGE: 100.00% -- 2/2 branches in 19 files
+- 85.71% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -48,17 +67,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [2.0.31] - 2026-11-27
 
@@ -848,7 +861,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - silent_stream
   - timecop-rspec
 
-[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.31...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.32...HEAD
+[2.0.32]: https://github.com/kettle-dev/kettle-test/compare/v2.0.31...v2.0.32
+[2.0.32t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.32
 [2.0.31]: https://github.com/kettle-dev/kettle-test/compare/v2.0.30...v2.0.31
 [2.0.31t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.31
 [2.0.30]: https://github.com/kettle-dev/kettle-test/compare/v2.0.29...v2.0.30
