@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 12 project files since the last release:
-  - code and tests (1)
-  - dependencies (9)
-  - other (2)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [2.0.33] - 2026-12-04
+
+- TAG: [v2.0.33][2.0.33t]
+- COVERAGE: 97.46% -- 115/118 lines in 19 files
+- BRANCH COVERAGE: 100.00% -- 2/2 branches in 19 files
+- 85.71% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 12 project files since the last release:
+  - code and tests (1)
+  - dependencies (9)
+  - other (2)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [2.0.32] - 2026-12-04
 
@@ -869,7 +878,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - silent_stream
   - timecop-rspec
 
-[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.32...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.33...HEAD
+[2.0.33]: https://github.com/kettle-dev/kettle-test/compare/v2.0.32...v2.0.33
+[2.0.33t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.33
 [2.0.32]: https://github.com/kettle-dev/kettle-test/compare/v2.0.31...v2.0.32
 [2.0.32t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.32
 [2.0.31]: https://github.com/kettle-dev/kettle-test/compare/v2.0.30...v2.0.31
