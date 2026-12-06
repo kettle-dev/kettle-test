@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [2.0.34] - 2026-12-06
+
+- TAG: [v2.0.34][2.0.34t]
+- COVERAGE: 97.46% -- 115/118 lines in 19 files
+- BRANCH COVERAGE: 100.00% -- 2/2 branches in 19 files
+- 85.71% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 33 project files since the last release:
   - code and tests (1)
   - dependencies (10)
@@ -30,14 +47,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
-
-### Deprecated
-
-### Removed
-
-### Fixed
-
-### Security
 
 ## [2.0.33] - 2026-12-04
 
@@ -887,7 +896,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - silent_stream
   - timecop-rspec
 
-[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.33...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.34...HEAD
+[2.0.34]: https://github.com/kettle-dev/kettle-test/compare/v2.0.33...v2.0.34
+[2.0.34t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.34
 [2.0.33]: https://github.com/kettle-dev/kettle-test/compare/v2.0.32...v2.0.33
 [2.0.33t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.33
 [2.0.32]: https://github.com/kettle-dev/kettle-test/compare/v2.0.31...v2.0.32
