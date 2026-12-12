@@ -243,7 +243,7 @@ GEM
     kettle-ndjson (0.1.30)
       version_gem (~> 1.1, >= 1.1.17)
     kettle-rb (0.1.27)
-    kettle-soup-cover (3.0.21)
+    kettle-soup-cover (3.0.22)
       kettle-wash (~> 0.1, >= 0.1.17)
       simplecov (>= 1.0)
       simplecov-cobertura (>= 4.0)
@@ -743,7 +743,7 @@ CHECKSUMS
   kettle-jem (8.0.3) sha256=4c6704bb7779b3e494f254672b982fc46c2cbd889b48021e96be173c39a56371
   kettle-ndjson (0.1.30) sha256=b8506bb953f78241e94024c2d9bf0619825bafcee0df9327e3ec2a00f8cc13ec
   kettle-rb (0.1.27) sha256=ece769d60820b417d6ad1b6c502cfdd076030ca6eca1d4a80c5b51a60c74d745
-  kettle-soup-cover (3.0.21) sha256=85705efbef40eda2042bebde5aa5f220dd65265b76b3e62ddd0bfd6990c62bad
+  kettle-soup-cover (3.0.22) sha256=7d61a85948de27c6abacbfcb3249da5d7df85d0651119555361dcdf6ee5a0887
   kettle-test (2.0.35)
   kettle-wash (0.1.20) sha256=a18cf3544df26ab1e852c18986e1c919ddc0daf081a0f6e3f08d66e4e9d8c0c0
   kramdown (2.6.1) sha256=fbef3479b69c875aacb118dde77a40d6cc3a91e2c1d505a4c3f3f9e92d142641
