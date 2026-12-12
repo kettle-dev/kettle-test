@@ -325,7 +325,7 @@ GEM
       ruby-merge (= 8.0.2)
       tree_haver (= 8.0.2)
       version_gem (~> 1.1, >= 1.1.17)
-    psych (5.5.3)
+    psych (5.5.4)
       date
       stringio
     psych-merge (8.0.2)
@@ -785,7 +785,7 @@ CHECKSUMS
   prism (2.3.0-x86_64-linux-gnu) sha256=c8773b11d91c60c8dd93d5933fe964cea754b0450dfa968456fa559bb8653839
   prism (2.3.0-x86_64-linux-musl) sha256=e431e11aa598aef88563449db6f58bb60217634be1721f662af8d8a3e4d4261c
   prism-merge (8.0.2) sha256=8a50cc3806a55d98b93f2f68af28119db77eb682b2cffe15e4cbf9092dc8bd9b
-  psych (5.5.3) sha256=25269280aa07352173825e473fe9f8e6f4c5c9f7e0fdf39e22e2ddd6a707487a
+  psych (5.5.4) sha256=9f7100b448b06a7950bc71b73af5ebf0ba46554822b13402fa9bdebe9c5b0c95
   psych-merge (8.0.2) sha256=7500a370e9f94f97219bd70946b578bcecc3565115d5943a6cfa54d093c89b0c
   public_suffix (7.1.0) sha256=065ce917c650e71ed3b79f29f950cc64bcec8bf360baf664e0d850a8f3d79db9
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
