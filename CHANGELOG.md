@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [2.0.36] - 2026-12-13
+
+- TAG: [v2.0.36][2.0.36t]
+- COVERAGE: 97.46% -- 115/118 lines in 19 files
+- BRANCH COVERAGE: 100.00% -- 2/2 branches in 19 files
+- 85.71% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 14 project files since the last release:
   - code and tests (1)
   - dependencies (8)
@@ -30,10 +47,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
 
-### Deprecated
-
-### Removed
-
 ### Fixed
 
 - kettle-jem-template-20261212-004 - Refresh the appraisal-root lockfile after templating changes direct sibling wiring so release tooling can find the locked nomono bootstrap gem.
@@ -41,8 +54,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261212-005 - Generated `Appraisal.root.gemfile` now declares `gem "nomono"` outside the env-gated direct-sibling block (guarded by `!respond_to?(:generator_only)` and skipped below Ruby 3.2, nomono's own floor), so Bundler keeps nomono registry-locked in `Appraisal.root.gemfile.lock` across rewrites in every env while old-Ruby compatibility lanes can still bundle; previously the first plain-env `bundle` run dropped it and release bootstrap isolation failed with `Cannot isolate Gemfile bootstrap "nomono"`.
 
 - kettle-jem-template-20261212-006 - Generated `Appraisal.root.gemfile` loads `gemfiles/modular/templating.gemfile` under plain Bundler (`bundle check`/`install`/`update`) when `K_JEM_TEMPLATING=true` or `STRUCTUREDMERGE_DEV` is set, not only inside `generator_only`, so unreleased StructuredMerge siblings resolve outside Appraisal generation.
-
-### Security
 
 ## [2.0.35] - 2026-12-12
 
@@ -955,7 +966,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - silent_stream
   - timecop-rspec
 
-[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.35...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.36...HEAD
+[2.0.36]: https://github.com/kettle-dev/kettle-test/compare/v2.0.35...v2.0.36
+[2.0.36t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.36
 [2.0.35]: https://github.com/kettle-dev/kettle-test/compare/v2.0.34...v2.0.35
 [2.0.35t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.35
 [2.0.34]: https://github.com/kettle-dev/kettle-test/compare/v2.0.33...v2.0.34
