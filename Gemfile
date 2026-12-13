@@ -87,7 +87,7 @@ if direct_sibling_gems.any? &&
 
     eval_nomono_gems(
       gems: direct_sibling_gems,
-      requirements: {"kettle-ndjson" => ["~> 0.1", ">= 0.1.27"]},
+      requirements: {"kettle-ndjson" => ["~> 0.1", ">= 0.1.30"]},
       prefix: "KETTLE_DEV",
       path_env: "KETTLE_DEV_DEV",
       root: ["src", "my", "kettle-dev"],
