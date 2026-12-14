@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "date"
+require "rspec/core/version"
 require_relative "test/version"
 
 # Kettle namespace for the kettle-dev ecosystem of gems.

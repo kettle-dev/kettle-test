@@ -49,6 +49,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Fixed
 
+- Fix load-time `NameError: uninitialized constant Kettle::Test::RSpec` when `kettle/test` is required in a context where RSpec is present as a dependency but not yet loaded (e.g. the Duel perf harness loading the project lib under `gemfiles/perf.gemfile`): require `rspec/core/version` before referencing `RSpec::Core::Version::STRING`.
+
 - kettle-jem-template-20261212-004 - Refresh the appraisal-root lockfile after templating changes direct sibling wiring so release tooling can find the locked nomono bootstrap gem.
 
 - kettle-jem-template-20261212-005 - Generated `Appraisal.root.gemfile` now declares `gem "nomono"` outside the env-gated direct-sibling block (guarded by `!respond_to?(:generator_only)` and skipped below Ruby 3.2, nomono's own floor), so Bundler keeps nomono registry-locked in `Appraisal.root.gemfile.lock` across rewrites in every env while old-Ruby compatibility lanes can still bundle; previously the first plain-env `bundle` run dropped it and release bootstrap isolation failed with `Cannot isolate Gemfile bootstrap "nomono"`.
