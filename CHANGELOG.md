@@ -22,23 +22,34 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 11 project files since the last release:
-  - code and tests (1)
-  - dependencies (5)
-  - documentation (2)
-  - other (3)
-
 ### Deprecated
 
 ### Removed
 
 ### Fixed
 
+### Security
+
+## [2.0.37] - 2026-12-15
+
+- TAG: [v2.0.37][2.0.37t]
+- COVERAGE: 97.48% -- 116/119 lines in 19 files
+- BRANCH COVERAGE: 100.00% -- 2/2 branches in 19 files
+- 85.71% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 11 project files since the last release:
+  - code and tests (1)
+  - dependencies (5)
+  - documentation (2)
+  - other (3)
+
+### Fixed
+
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [2.0.36] - 2026-12-13
 
@@ -978,7 +989,9 @@ Please file a bug if you notice a violation of semantic versioning.
   - silent_stream
   - timecop-rspec
 
-[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.36...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-test/compare/v2.0.37...HEAD
+[2.0.37]: https://github.com/kettle-dev/kettle-test/compare/v2.0.36...v2.0.37
+[2.0.37t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.37
 [2.0.36]: https://github.com/kettle-dev/kettle-test/compare/v2.0.35...v2.0.36
 [2.0.36t]: https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.36
 [2.0.35]: https://github.com/kettle-dev/kettle-test/compare/v2.0.34...v2.0.35

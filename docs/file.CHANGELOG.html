@@ -145,7 +145,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-test/compare/v2.0.36...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/kettle-dev/kettle-test/compare/v2.0.37...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -159,6 +159,41 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="2037---2026-12-15">
+<a href="https://github.com/kettle-dev/kettle-test/compare/v2.0.36...v2.0.37">2.0.37</a> - 2026-12-15</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/kettle-dev/kettle-test/releases/tag/v2.0.37">v2.0.37</a>
+</li>
+  <li>COVERAGE: 97.48% – 116/119 lines in 19 files</li>
+  <li>BRANCH COVERAGE: 100.00% – 2/2 branches in 19 files</li>
+  <li>85.71% documented</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 11 project files since the last release:
+    <ul>
+      <li>code and tests (1)</li>
+      <li>dependencies (5)</li>
+      <li>documentation (2)</li>
+      <li>other (3)</li>
+    </ul>
+  </li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>
+    <p>kettle-jem-template-20261213-001 - <code>.gitignore</code> no longer ignores the main <code>Gemfile.lock</code>: templating removes legacy <code>Gemfile.lock</code>, <code>/Gemfile.lock</code>, and <code>**/Gemfile.lock</code> rules, because the lockfile must be committed.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the <code>ruby-openid</code> gem in <code>ruby-openid2/</code>), passing nomono a <code>subdirs:</code> map, so the family <code>*_DEV</code> variable resolves them locally.</p>
+  </li>
+</ul>
+
 <h2 id="2036---2026-12-13">
 <a href="https://github.com/kettle-dev/kettle-test/compare/v2.0.35...v2.0.36">2.0.36</a> - 2026-12-13</h2>
 
@@ -170,7 +205,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>85.71% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 14 project files since the last release:
@@ -184,9 +219,12 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.</li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
+  <li>
+    <p>Fix load-time <code>NameError: uninitialized constant Kettle::Test::RSpec</code> when <code>kettle/test</code> is required in a context where RSpec is present as a dependency but not yet loaded (e.g. the Duel perf harness loading the project lib under <code>gemfiles/perf.gemfile</code>): require <code>rspec/core/version</code> before referencing <code>RSpec::Core::Version::STRING</code>.</p>
+  </li>
   <li>
     <p>kettle-jem-template-20261212-004 - Refresh the appraisal-root lockfile after templating changes direct sibling wiring so release tooling can find the locked nomono bootstrap gem.</p>
   </li>
@@ -215,7 +253,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>kettle-jem-template-20261206-002 - New optional <code>templates.include</code> / <code>templates.exclude</code> config keys layer durable per-project deviations over the template profile’s default entries; both are re-applied on every templating run. Typical use: monorepos that lint at the root can exclude member RuboCop configs (<code>exclude: [.rubocop, .rubocop.yml, .rubocop_rspec.yml]</code>) without the profile sync restoring them.</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 23 project files since the last release:
@@ -233,7 +271,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>kettle-jem-template-20261210-003 - Gated <code>.github/workflows/platforms.yml</code> pull requests (macOS and Windows) on branch names (<code>platforms/*</code>, <code>macos/*</code>, <code>windows/*</code>, <code>feature/release*</code>) or <code>Release </code> PR titles — matching JRuby and TruffleRuby workflows — and documented the branch conventions in <code>CONTRIBUTING.md</code>.</li>
 </ul>
 
-<h3 id="fixed-2">Fixed</h3>
+<h3 id="fixed-3">Fixed</h3>
 
 <ul>
   <li>
@@ -276,7 +314,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>85.71% documented</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 33 project files since the last release:
@@ -302,7 +340,7 @@ guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending
   <li>85.71% documented</li>
 </ul>
 
-<h3 id="changed-4">Changed</h3>
+<h3 id="changed-5">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 12 project files since the last release:
@@ -336,7 +374,7 @@ schedule, the last release, and <code>rake duel</code> compares local changes, w
 the benchmarks in <code>duel/</code>.</li>
 </ul>
 
-<h3 id="changed-5">Changed</h3>
+<h3 id="changed-6">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 35 project files since the last release:
@@ -383,7 +421,7 @@ Vulnerability Reporting.</li>
   <li>85.71% documented</li>
 </ul>
 
-<h3 id="changed-6">Changed</h3>
+<h3 id="changed-7">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 14 project files since the last release:
@@ -419,7 +457,7 @@ Vulnerability Reporting.</li>
 <code>Kettle::Test::ProgressFormatter</code>: opt-in (<code>KETTLE_TEST_EVENTS=1</code>) throttled <code>test_progress</code> NDJSON events for plain rspec runs, an adapter over <code>Kettle::Ndjson::TestProgress</code> (kettle-ndjson &gt;= 0.1.24)</li>
 </ul>
 
-<h3 id="changed-7">Changed</h3>
+<h3 id="changed-8">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 14 project files:
@@ -448,7 +486,7 @@ Vulnerability Reporting.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-8">Changed</h3>
+<h3 id="changed-9">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -479,7 +517,7 @@ Vulnerability Reporting.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-9">Changed</h3>
+<h3 id="changed-10">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 17 project files:
@@ -509,7 +547,7 @@ Vulnerability Reporting.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-10">Changed</h3>
+<h3 id="changed-11">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 3 project files:
@@ -535,7 +573,7 @@ Vulnerability Reporting.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-11">Changed</h3>
+<h3 id="changed-12">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 4 project files:
@@ -563,7 +601,7 @@ Vulnerability Reporting.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-12">Changed</h3>
+<h3 id="changed-13">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/template: updated 22 project files:
@@ -589,7 +627,7 @@ Vulnerability Reporting.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-13">Changed</h3>
+<h3 id="changed-14">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 12 project files:
@@ -630,7 +668,7 @@ dependency doesn’t support one or more of this project’s declared<br>
 engine support needs.</li>
 </ul>
 
-<h3 id="changed-14">Changed</h3>
+<h3 id="changed-15">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 22 project files:
@@ -648,7 +686,7 @@ engine support needs.</li>
   </li>
 </ul>
 
-<h3 id="fixed-3">Fixed</h3>
+<h3 id="fixed-4">Fixed</h3>
 
 <ul>
   <li>
@@ -670,7 +708,7 @@ engine support needs.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="fixed-4">Fixed</h3>
+<h3 id="fixed-5">Fixed</h3>
 
 <ul>
   <li>The run highlights no longer show a green check when the run failed without<br>
@@ -689,7 +727,7 @@ as a crashed parallel worker).</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-15">Changed</h3>
+<h3 id="changed-16">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 8 project files:
@@ -719,7 +757,7 @@ as a crashed parallel worker).</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-16">Changed</h3>
+<h3 id="changed-17">Changed</h3>
 
 <ul>
   <li>
@@ -730,7 +768,7 @@ as a crashed parallel worker).</li>
   </li>
 </ul>
 
-<h3 id="fixed-5">Fixed</h3>
+<h3 id="fixed-6">Fixed</h3>
 
 <ul>
   <li>Fix the README Configuration link so release Markdown reference validation resolves its heading anchor.</li>
@@ -747,7 +785,7 @@ as a crashed parallel worker).</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="fixed-6">Fixed</h3>
+<h3 id="fixed-7">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260802-001 - Devcontainer JSON files now merge as JSONC,<br>
@@ -765,14 +803,14 @@ preserving comments and trailing commas during template updates.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-17">Changed</h3>
+<h3 id="changed-18">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-001 - Generated README gem dashboard links now<br>
 use ClickGems instead of BestGems.</li>
 </ul>
 
-<h3 id="fixed-7">Fixed</h3>
+<h3 id="fixed-8">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260801-002 - Generated RSpec helpers now normalize<br>
@@ -799,7 +837,7 @@ matching Galtzo-hosted asset exists.</li>
 
 <h3 id="added-5">Added</h3>
 
-<h3 id="fixed-8">Fixed</h3>
+<h3 id="fixed-9">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260728-003 - Generated dep-heads workflows now run<br>
@@ -853,7 +891,7 @@ RSpec helpers provided by <code>kettle-test</code>.</p>
   </li>
 </ul>
 
-<h3 id="changed-18">Changed</h3>
+<h3 id="changed-19">Changed</h3>
 
 <ul>
   <li>
@@ -873,7 +911,7 @@ setup-ruby-flash planning and can prepare appraisal-only jobs without<br>
 installing the main Gemfile bundle.</li>
 </ul>
 
-<h3 id="fixed-9">Fixed</h3>
+<h3 id="fixed-10">Fixed</h3>
 
 <ul>
   <li>
@@ -903,14 +941,14 @@ avoiding setup failures before the test suite starts.</li>
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-19">Changed</h3>
+<h3 id="changed-20">Changed</h3>
 
 <ul>
   <li>The <code>kettle-test</code> executable now supports <code>-v</code> / <code>--version</code> and prints a<br>
 standard startup header before invoking the test runner.</li>
 </ul>
 
-<h3 id="fixed-10">Fixed</h3>
+<h3 id="fixed-11">Fixed</h3>
 
 <ul>
   <li>The <code>kettle-test</code> executable now uses normal <code>require</code> loading for its version<br>
@@ -928,7 +966,7 @@ file, avoiding <code>require_relative</code> lint drift in shipped executables.<
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="fixed-11">Fixed</h3>
+<h3 id="fixed-12">Fixed</h3>
 
 <ul>
   <li>Final run highlights now deduplicate identical failed-example lines emitted<br>
@@ -946,7 +984,7 @@ more than once by runner output streams.</li>
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="fixed-12">Fixed</h3>
+<h3 id="fixed-13">Fixed</h3>
 
 <ul>
   <li>
@@ -966,7 +1004,7 @@ kettle-test silent mode is enabled, while preserving an explicit<br>
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-20">Changed</h3>
+<h3 id="changed-21">Changed</h3>
 
 <ul>
   <li>
@@ -992,7 +1030,7 @@ now include a RubyForum help badge.</li>
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="fixed-13">Fixed</h3>
+<h3 id="fixed-14">Fixed</h3>
 
 <ul>
   <li>
@@ -1011,7 +1049,7 @@ selectors are forwarded unchanged to the default <code>turbo_tests2</code> runne
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-21">Changed</h3>
+<h3 id="changed-22">Changed</h3>
 
 <ul>
   <li>
@@ -1030,7 +1068,7 @@ selectors are forwarded unchanged to the default <code>turbo_tests2</code> runne
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="fixed-14">Fixed</h3>
+<h3 id="fixed-15">Fixed</h3>
 
 <ul>
   <li>Package configured license files in gem release file lists.</li>
@@ -1047,7 +1085,7 @@ selectors are forwarded unchanged to the default <code>turbo_tests2</code> runne
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-22">Changed</h3>
+<h3 id="changed-23">Changed</h3>
 
 <ul>
   <li>Runtime dependency <code>rspec-stubbed_env</code> now requires v1.0.5 or newer.</li>
@@ -1064,7 +1102,7 @@ selectors are forwarded unchanged to the default <code>turbo_tests2</code> runne
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-23">Changed</h3>
+<h3 id="changed-24">Changed</h3>
 
 <ul>
   <li>Updated to latest kettle-jem template
@@ -1097,7 +1135,7 @@ selectors are forwarded unchanged to the default <code>turbo_tests2</code> runne
   </li>
 </ul>
 
-<h3 id="changed-24">Changed</h3>
+<h3 id="changed-25">Changed</h3>
 
 <ul>
   <li>Retemplated project metadata and CI/development automation with <code>kettle-jem</code> v7.0.0.</li>
@@ -1115,7 +1153,7 @@ selectors are forwarded unchanged to the default <code>turbo_tests2</code> runne
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-25">Changed</h3>
+<h3 id="changed-26">Changed</h3>
 
 <ul>
   <li>
@@ -1128,7 +1166,7 @@ and <code>yard-fence</code> 0.9.3.</p>
   </li>
 </ul>
 
-<h3 id="fixed-15">Fixed</h3>
+<h3 id="fixed-16">Fixed</h3>
 
 <ul>
   <li>
@@ -1151,14 +1189,14 @@ GitHub organization.</p>
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-26">Changed</h3>
+<h3 id="changed-27">Changed</h3>
 
 <ul>
   <li>Retemplated project workflows with the current kettle-jem template and raised<br>
 the runtime <code>turbo_tests2</code> dependency floor to v3.1.2.</li>
 </ul>
 
-<h3 id="fixed-16">Fixed</h3>
+<h3 id="fixed-17">Fixed</h3>
 
 <ul>
   <li>
@@ -1177,7 +1215,7 @@ the randomization seed needed to reproduce order-dependent failures.</li>
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-27">Changed</h3>
+<h3 id="changed-28">Changed</h3>
 
 <ul>
   <li>Retemplated project files with the current kettle-jem template, including<br>
@@ -1186,7 +1224,7 @@ refreshed coverage and style dependency floors.</li>
   <li>Updated to latest versions of other dependencies</li>
 </ul>
 
-<h3 id="fixed-17">Fixed</h3>
+<h3 id="fixed-18">Fixed</h3>
 
 <ul>
   <li>Made the ENV-driven configuration spec explicitly remove nil-valued child<br>
@@ -1204,7 +1242,7 @@ process overrides so JRuby 9.2 does not inherit <code>KETTLE_TEST_SILENT=false</
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-28">Changed</h3>
+<h3 id="changed-29">Changed</h3>
 
 <ul>
   <li>Retemplated project files with the current kettle-jem template, including the<br>
@@ -1213,7 +1251,7 @@ refresh, and updated development dependency floors.</li>
   <li>Updated the runtime <code>turbo_tests2</code> dependency to require v3.1.0 or newer.</li>
 </ul>
 
-<h3 id="fixed-18">Fixed</h3>
+<h3 id="fixed-19">Fixed</h3>
 
 <ul>
   <li>
@@ -1233,7 +1271,7 @@ root-level <code>coverage/</code> and <code>tmp/</code> instead of being written
   <li>90.00% documented</li>
 </ul>
 
-<h3 id="changed-29">Changed</h3>
+<h3 id="changed-30">Changed</h3>
 
 <ul>
   <li>Refreshed generated project templates and CI workflows.</li>
@@ -1244,7 +1282,7 @@ release.</li>
   <li>Updated the coverage bundle to require <code>kettle-soup-cover</code> 1.1.3 or newer.</li>
 </ul>
 
-<h3 id="fixed-19">Fixed</h3>
+<h3 id="fixed-20">Fixed</h3>
 
 <ul>
   <li>
@@ -1278,7 +1316,7 @@ timing, and coverage summary.</li>
 helpers and configuration constants.</li>
 </ul>
 
-<h3 id="changed-30">Changed</h3>
+<h3 id="changed-31">Changed</h3>
 
 <ul>
   <li>
@@ -1308,14 +1346,14 @@ dependency and requires Ruby 2.4 or newer.</li>
   <li>100.00% documented</li>
 </ul>
 
-<h3 id="changed-31">Changed</h3>
+<h3 id="changed-32">Changed</h3>
 
 <ul>
   <li>Upgraded to <a href="https://github.com/appraisal-rb/appraisal2/releases/tag/v3.0.1">appraisal2 v3.0.1</a>
 </li>
 </ul>
 
-<h3 id="fixed-20">Fixed</h3>
+<h3 id="fixed-21">Fixed</h3>
 
 <ul>
   <li>removed redundant development dependencies</li>
@@ -1360,7 +1398,7 @@ dependency and requires Ruby 2.4 or newer.</li>
   </li>
 </ul>
 
-<h3 id="changed-32">Changed</h3>
+<h3 id="changed-33">Changed</h3>
 
 <ul>
   <li>Updated documentation on hostile takeover of RubyGems
@@ -1406,7 +1444,7 @@ dependency and requires Ruby 2.4 or newer.</li>
   <li>more complete usage documentation</li>
 </ul>
 
-<h3 id="fixed-21">Fixed</h3>
+<h3 id="fixed-22">Fixed</h3>
 
 <ul>
   <li>completed change of backports to runtime dependency</li>
@@ -1447,7 +1485,7 @@ dependency and requires Ruby 2.4 or newer.</li>
   <li>default config for rspec-pending_for</li>
 </ul>
 
-<h3 id="changed-33">Changed</h3>
+<h3 id="changed-34">Changed</h3>
 
 <ul>
   <li>upgraded kettle-dev to 1.1.34 for development</li>
@@ -1471,7 +1509,7 @@ dependency and requires Ruby 2.4 or newer.</li>
   <li>opencollective funding links to README.md</li>
 </ul>
 
-<h3 id="changed-34">Changed</h3>
+<h3 id="changed-35">Changed</h3>
 
 <ul>
   <li>kettle-dev 1.0.18 for development</li>
@@ -1500,7 +1538,7 @@ dependency and requires Ruby 2.4 or newer.</li>
   <li>checksums from packaged gem</li>
 </ul>
 
-<h3 id="fixed-22">Fixed</h3>
+<h3 id="fixed-23">Fixed</h3>
 
 <ul>
   <li>gem packaged without checksums
@@ -1533,7 +1571,7 @@ dependency and requires Ruby 2.4 or newer.</li>
   <li>RSpec shared context: “with rake”</li>
 </ul>
 
-<h3 id="fixed-23">Fixed</h3>
+<h3 id="fixed-24">Fixed</h3>
 
 <ul>
   <li>Typos in README.md</li>
