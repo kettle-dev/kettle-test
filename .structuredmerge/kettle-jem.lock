@@ -679,7 +679,7 @@ files:
   CHANGELOG.md:
     recipe: template_source_application_CHANGELOG_md
     action: write
-    dest_sha256: 129731aaf10a120e25d21b30ae55d26a71a536c9c6fed915f98df3591ebd4656
+    dest_sha256: bb95f8a4b770a53bb7e4debe408470c37bca6fb511ed1aa059b755a5ef287d4c
     input_fingerprint: 945ae9a67830e19928ca980c5f13dd6fedccbe275754d36f4a9b9ee6a0f7269e
     template_sources:
     - CHANGELOG.md.example
@@ -798,8 +798,8 @@ files:
   duel/boot_duel.rb:
     recipe: template_source_application_duel_boot_duel_rb
     action: write
-    dest_sha256: e53f2f00f3bade6b5c6fdc6bb4e638d36077b85d1539c0bcae33146729e27cd1
-    input_fingerprint: 5bdb19ab89ba5b94c7d64204b468cdc39b7191ba27ef46d91741715cfb36ca30
+    dest_sha256: ae0b800c9c2b73f0a5777ee03ec8f197b80929b9c520c1d70f13c4afaa811e14
+    input_fingerprint: 64a142b5f565e1aa942864fc82116f8454f71e86836f0be8489ad6e7f4986052
     template_sources:
     - duel/boot_duel.rb.example
   gemfiles/modular/benchmark/r4/v0.5.gemfile:
